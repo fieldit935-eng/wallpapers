@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallify - HD Wallpapers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Wall<span>ify.</span></h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#gallery">Explore</a>
+        <a href="#gallery">Wallpapers</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Find Your Perfect Wallpaper</h2>
+    <p>Discover beautiful HD wallpapers for your devices.</p>
+
+    <input type="text" id="search"
+    placeholder="Search wallpapers...">
+</section>
+
+<div class="categories">
+    <button class="active" onclick="filterImages('All', this)">All</button>
+    <button onclick="filterImages('Nature', this)">Nature</button>
+    <button onclick="filterImages('Cars', this)">Cars</button>
+    <button onclick="filterImages('Anime', this)">Anime</button>
+    <button onclick="filterImages('Space', this)">Space</button>
+    <button onclick="filterImages('Gaming', this)">Gaming</button>
+</div>
+
+<main id="gallery" class="gallery"></main>
+
+<footer>
+    <h2>Wallify.</h2>
+    <p>Beautiful wallpapers for everyone.</p>
+    <p>© 2026 Wallify. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
